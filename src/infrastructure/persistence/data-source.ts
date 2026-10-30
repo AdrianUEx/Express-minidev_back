@@ -8,7 +8,7 @@ import * as typeOrmEntities from "../entities";
 // * In order to use DataSource it must be first invoked in the main file (usually app.js/index.js). Then, you can recover that instance by invoking the .manager() or .getRepository() method
 
 export const AppDataSource = new DataSource({
-  type: "postgres",
+  type: "postgres", // * Mandatory ALWAYS
   // ! if you want to use Supabase, then you must use the url property instead of host, port, username, password and database properties. The url property is simply the connection string that you can get from the supabase dashboard, and it is made by these properties, that's why you don't need them.
   host: "localhost",
   port: 5432,

@@ -1,7 +1,6 @@
 import { Book } from "../../../domain/models/book";
 import { BookRepositoryInterface } from "../../../domain/repositories/bookRepository.interface";
 import { TypeORMBook } from "../../entities/typeOrmBook";
-import { AppDataSource } from "../../persistence/data-source";
 import { ormBookRepository } from "./dependencies/repositoryDependencies";
 
 

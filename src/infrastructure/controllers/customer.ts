@@ -12,7 +12,7 @@ export async function getCustomers(req: Request, res: Response) {
   let customerList: TypeORMCustomer[] = [];
   const useCase = new customerUseCases.CustomerSearcher(customerRepository);
 
-  // customerList = await customerRepository.find(); // * .find() without arguments executes a SELECT * FROM "Customer"; query, whereTypeORMCustomeris the database table
+  // customerList = await customerRepository.find(); // * .find() without arguments executes a SELECT * FROM "Customer"; query, where TypeORMCustomer is the database table
   customerList = await useCase.run();
   res.status(200).send({ customerList });
 }
@@ -33,7 +33,7 @@ export async function getCustomer(req: Request, res: Response) {
 export async function signUpCustomer(req: Request, res: Response) {
   const useCase = new customerUseCases.CustomerCreator(customerRepository);
 
-  const newCustomer: TypeORMCustomer = req.body; // * This is the JSON of a newTypeORMCustomercoming from a form or similar.
+  const newCustomer: TypeORMCustomer = req.body; // * This is the JSON of a newTypeORMCustomer coming from a form or similar.
   // ! done like this on purpose in case it needs to be changed later.
   newCustomer.name = req.body.name;
   newCustomer.lastname = req.body.lastname;

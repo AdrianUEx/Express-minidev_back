@@ -1,7 +1,6 @@
 import { Customer } from "../../../domain/models/customer";
 import { CustomerRepositoryInterface } from "../../../domain/repositories/customerRepository.interface";
 import { TypeORMCustomer } from "../../entities/typeOrmCustomer";
-import { AppDataSource } from "../../persistence/data-source";
 import { ormCustomerRepository } from "./dependencies/repositoryDependencies";
 
 

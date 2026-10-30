@@ -1,6 +1,5 @@
 import { Author } from "../../../domain/models/author";
 import { AuthorRepositoryInterface } from "../../../domain/repositories/authorRepository.interface";
-import { AppDataSource } from "../../persistence/data-source";
 import { TypeORMAuthor } from "../../entities/typeOrmAuthor";
 import { ormAuthorRepository } from "./dependencies/repositoryDependencies";
 
