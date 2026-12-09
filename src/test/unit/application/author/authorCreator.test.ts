@@ -15,10 +15,10 @@ describe('New author creation', () => {
         authorRepositoryInterface = {
             find: sinon.stub(),
             findById: sinon.stub(),
-            create: sinon.stub(),
+            create: sinon.stub().resolves(author),
             update: sinon.stub(),
             delete: sinon.stub(),
-        },
+        };
         author = {
             id: 0,
             name: "Test",
@@ -34,7 +34,8 @@ describe('New author creation', () => {
     it('must create a new author and not return a result whether it worked or not', async () => {
 
         const result = await useCase.run(author);
-        expect(result).to.be.empty;
+        expect(result).to.be.undefined;
+        sinon.assert.calledOnce(authorRepositoryInterface.create as sinon.SinonStub);
     })
 
 

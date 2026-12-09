@@ -7,7 +7,7 @@
     "build": "tsc",
     "start": "node dist/index.js",
     "dev": "ts-node-dev --respawn --transpile-only src/infrastructure/index.ts",
-    "test": "mocha --recursive --timeout 5000"
+    "test": "mocha --recursive --watch"
   },
   "dependencies": {
     "body-parser": "^2.3.0",
@@ -35,6 +35,7 @@
     "chai-http": "^5.2.1",
     "dotenv": "^17.4.2",
     "mocha": "^12.0.3",
+    "sinon": "^22.1.0",
     "ts-node": "^10.9.2",
     "ts-node-dev": "^2.0.0",
     "typescript": "^5.9.3"

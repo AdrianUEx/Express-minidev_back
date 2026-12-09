@@ -1,0 +1,9 @@
+// Mocha admits comments, even if the file is a JSON file.
+// Mocha busca con ./test, so it needs to be configured in the spec property in order to find the tests properly, becasuse this file is not inside src folder.
+
+{
+    "extension": ["ts"],
+    "reporter": "landing",
+    "require": ["ts-node/register"],
+    "spec": "src/**/*.test.ts"
+}
